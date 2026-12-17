@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quà Giáng sinh: Trợ lý giáo viên Hồng Vân 2 trên Gemini</title>
+<meta name="description" content="Tặng thầy cô Trường THCS Hồng Vân 2 trợ lý soạn giáo án 5512, bài giảng, phiếu học tập và hỏi đáp văn bản Giáo dục AI – chạy trên Gemini miễn phí.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1.ai.vn/skill-gdai/">
+<meta property="og:title" content="🎁 Quà Giáng sinh: Trợ lý giáo viên Hồng Vân 2 trên Gemini">
+<meta property="og:description" content="Soạn giáo án 5512, bài giảng, phiếu học tập và hỏi đáp văn bản Giáo dục AI – miễn phí, theo đúng Quy tắc sử dụng AI của trường.">
+<meta property="og:image" content="https://1.ai.vn/skill-gdai/assets/img/og.jpg">
+<meta name="theme-color" content="#7a1527">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--do:#9b1c31;--do-dam:#7a1527;--thong:#1f4d3a;--kem:#fff8ee;--vang:#c9a227;--chu:#3b2a1e;--mo:#7b6650;--vien:#ead9bf}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--chu);
+  background:var(--kem) radial-gradient(circle at 20% 0%,#fff3dc 0,transparent 60%);line-height:1.6;font-size:17px}
+a{color:var(--do)}
+.day-thong{display:block;width:100%;height:auto;max-height:90px;object-fit:cover;object-position:center}
+.hero{position:relative;min-height:min(78vh,640px);display:grid;align-items:center;
+  background:#f6ead6 url(assets/img/hero.jpg) right center/cover no-repeat;color:var(--chu)}
+.hero::before{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(255,248,238,.95) 0%,rgba(255,248,238,.78) 38%,rgba(255,248,238,0) 62%)}
+.hero .noi{position:relative;max-width:1100px;margin:0 auto;padding:48px 20px;width:100%}
+.hero .chu{max-width:560px}
+.nhan{display:inline-block;background:#fff4d6;border:1px solid var(--vang);color:var(--do-dam);
+  border-radius:999px;padding:4px 14px;font-weight:600;font-size:15px}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,6vw,56px);line-height:1.15;margin:14px 0 12px;
+  color:var(--do-dam)}
+.hero p{font-size:clamp(17px,2.2vw,20px);margin:0 0 24px}
+.nut-hang{display:flex;flex-wrap:wrap;gap:12px}
+.nut{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:14px;font-weight:700;
+  text-decoration:none;font-size:17px;border:2px solid transparent;cursor:pointer;min-height:48px}
+.nut-chinh{background:linear-gradient(180deg,#d4af37,#b8901f);color:#3a2306;box-shadow:0 6px 18px rgba(201,162,39,.35)}
+.nut-phu{background:rgba(255,255,255,.85);color:var(--do);border-color:var(--do)}
+.nut-do{background:var(--do);color:#fff}
+.nut small{font-weight:400;opacity:.85}
+main{max-width:1100px;margin:0 auto;padding:8px 20px 40px}
+section{margin:44px 0}
+h2{font-family:"Playfair Display",Georgia,serif;color:var(--do-dam);font-size:clamp(26px,4vw,34px);margin:0 0 16px}
+.thu{display:grid;grid-template-columns:1fr 180px;gap:24px;align-items:center;background:#fff;border:1px solid var(--vien);
+  border-radius:20px;padding:26px 28px;box-shadow:0 10px 30px rgba(122,21,39,.08)}
+.thu > *{min-width:0}
+.thu p{margin:0 0 10px}
+.thu .ky{font-style:italic;color:var(--mo);margin-top:14px}
+.thu img{width:100%;height:auto}
+.luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.the{background:#fff;border:1px solid var(--vien);border-radius:18px;padding:18px;min-width:0}
+.the .bieu{font-size:30px}
+.the p{margin:6px 0 0}
+.demo{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;
+  background:linear-gradient(135deg,var(--thong),#2f6b52);color:#fff;border-radius:20px;padding:26px 28px}
+.demo > *{min-width:0}
+.demo h2{color:#ffe9a8;margin-bottom:8px}
+.demo p{margin:0}
+ol.buoc{counter-reset:b;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ol.buoc li{counter-increment:b;background:#fff;border:1px solid var(--vien);border-radius:14px;padding:14px 16px 14px 62px;
+  position:relative}
+ol.buoc li::before{content:counter(b);position:absolute;left:14px;top:12px;width:34px;height:34px;border-radius:50%;
+  background:var(--do);color:#fff;font-weight:700;display:grid;place-items:center}
+.ghi{background:#fff4d6;border-left:5px solid var(--vang);border-radius:10px;padding:12px 16px;margin-top:14px}
+ul.lenh{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
+ul.lenh li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--vien);border-radius:14px;
+  padding:12px 14px}
+ul.lenh code{font-family:inherit;flex:1;min-width:0}
+.chep{flex:none;border:1px solid var(--do);background:#fff;color:var(--do);border-radius:10px;padding:6px 12px;
+  font-weight:600;cursor:pointer;min-height:40px;font-family:inherit}
+.chep.da{background:var(--thong);border-color:var(--thong);color:#fff}
+.ba{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ba > div{background:#fff;border-top:6px solid var(--do);border-radius:16px;padding:16px;min-width:0;
+  box-shadow:0 6px 18px rgba(122,21,39,.06)}
+.ba h3{margin:0 0 6px;color:var(--do-dam)}
+.ba p{margin:0}
+ul.vb{columns:2;column-gap:28px;padding-left:20px;margin:0}
+ul.vb li{break-inside:avoid;margin-bottom:8px}
+footer{text-align:center;color:var(--mo);padding:24px 20px 90px;border-top:1px solid var(--vien)}
+#nhac{position:fixed;right:16px;bottom:16px;z-index:20;display:flex;align-items:center;gap:8px;border:none;cursor:pointer;
+  background:var(--do);color:#fff;border-radius:999px;padding:8px 16px 8px 8px;font:600 15px "Be Vietnam Pro",sans-serif;
+  box-shadow:0 8px 22px rgba(122,21,39,.35);min-height:48px}
+#nhac img{width:34px;height:34px}
+#nhac.dang img{animation:lac 1.6s ease-in-out infinite}
+@keyframes lac{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+#tuyet{position:fixed;inset:0;pointer-events:none;z-index:10}
+@media (max-width:720px){
+  body{font-size:16px}
+  .hero{min-height:0;background:none;display:block}
+  .hero::before{display:none}
+  .hero .anh{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:70% center}
+  .hero .noi{padding:22px 18px 8px}
+  .nut{width:100%;justify-content:center}
+  .thu,.demo{grid-template-columns:1fr;padding:20px}
+  .thu img{max-width:140px;margin:0 auto;order:-1}
+  .ba{grid-template-columns:1fr}
+  ul.vb{columns:1}
+}
+@media (min-width:721px){.hero .anh{display:none}}
+@media (prefers-reduced-motion:reduce){#tuyet{display:none}#nhac.dang img{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="tuyet" aria-hidden="true"></canvas>
+<img class="day-thong" src="assets/img/day-thong.png" alt="" aria-hidden="true">
+
+<header class="hero">
+  <img class="anh" src="assets/img/hero.jpg" alt="Góc bàn giáo viên đêm Giáng sinh với máy tính phát sáng">
+  <div class="noi"><div class="chu">
+    <span class="nhan">🎄 Quà Giáng sinh 2026</span>
+    <h1>Trợ lý giáo viên<br>Hồng Vân 2</h1>
+    <p>Soạn giáo án theo mẫu 5512, bài giảng, phiếu học tập và hỏi đáp văn bản Giáo dục AI – chạy trên Gemini
+      miễn phí, theo đúng Quy tắc sử dụng AI của trường.</p>
+    <div class="nut-hang">
+      <a class="nut nut-chinh" href="tai-ve/tro-ly-hv2.zip" download>🎁 Tải trợ lý <small>(124 KB)</small></a>
+      <a class="nut nut-phu" href="https://share.gemini.google/FrvyjxijNOOy" target="_blank" rel="noopener">▶ Xem demo</a>
+      <a class="nut nut-phu" href="tai-ve/HuongDan-TroLy-Gemini.pdf" target="_blank" rel="noopener">📄 Hướng dẫn (PDF)</a>
+    </div>
+  </div></div>
+</header>
+
+<main>
+  <section class="thu" aria-label="Lời tặng">
+    <div>
+      <p><strong>Kính gửi các thầy cô Trường THCS Hồng Vân 2,</strong></p>
+      <p>Nhân dịp Giáng sinh và buổi bồi dưỡng Giáo dục AI – Mức 1, xin gửi tặng thầy cô một trợ lý nhỏ chạy trên
+        Gemini. Trợ lý giúp soạn kế hoạch bài dạy theo mẫu 5512 của trường, dàn ý bài giảng, phiếu học tập, câu hỏi
+        luyện tập, và tra cứu nhanh 8 văn bản chỉ đạo về Giáo dục AI.</p>
+      <p>Trợ lý được dặn sẵn Quy tắc sử dụng AI của trường và chỉ soạn <strong>bản nháp</strong> – thầy cô kiểm tra,
+        chỉnh sửa và quyết định. Chúc thầy cô một mùa Giáng sinh ấm áp, an lành!</p>
+      <p class="ky">Đỗ Nam – THCS Hồng Vân 2</p>
+    </div>
+    <img src="assets/img/qua.png" alt="Hộp quà Giáng sinh">
+  </section>
+
+  <section aria-labelledby="lam-gi">
+    <h2 id="lam-gi">Trợ lý làm được gì?</h2>
+    <div class="luoi">
+<article class="the"><div class="bieu">📝</div><p><strong>Kế hoạch bài dạy</strong> (giáo án) theo mẫu CV 5512 nhà trường đang dùng</p></article>
+<article class="the"><div class="bieu">🎞️</div><p><strong>Bài giảng</strong>: dàn ý từng slide kèm lời giảng, dán vào PowerPoint / Google Trang trình bày</p></article>
+<article class="the"><div class="bieu">🧩</div><p><strong>Phiếu học tập, câu hỏi luyện tập</strong> có đáp án, giải thích, ghi mức Biết – Hiểu – Vận dụng</p></article>
+<article class="the"><div class="bieu">🤖</div><p><strong>Gợi ý lồng ghép củng cố Giáo dục AI</strong> vào bài của môn mình, đúng quy định KH 4758</p></article>
+<article class="the"><div class="bieu">📚</div><p><strong>Hỏi đáp văn bản</strong> về Giáo dục AI và năng lực số: 8 văn bản chỉ đạo và Quy tắc của trường, trả lời kèm <strong>căn cứ: văn bản, mục, trang</strong></p></article>
+    </div>
+  </section>
+
+  <section class="demo" aria-label="Xem demo">
+    <div>
+      <h2>Xem trợ lý làm việc thật</h2>
+      <p>Mở một cuộc trò chuyện mẫu trên Gemini để xem trợ lý soạn bài và trả lời ra sao trước khi cài.</p>
+    </div>
+    <a class="nut nut-chinh" href="https://share.gemini.google/FrvyjxijNOOy" target="_blank" rel="noopener">▶ Mở demo</a>
+  </section>
+
+  <section aria-labelledby="cai">
+    <h2 id="cai">Cài trợ lý – một lần, trên máy tính</h2>
+    <ol class="buoc">
+<li>Tải tệp <strong>tro-ly-hv2.zip</strong> (nút “Tải trợ lý” ở trang này) về máy tính. <strong>Không giải nén.</strong></li>
+<li>Mở Chrome, vào <strong>gemini.google.com</strong>, đăng nhập tài khoản Google của mình.</li>
+<li>Mở menu bên trái → <strong>Tuỳ chỉnh</strong> (Customize) → <strong>Kỹ năng</strong> (Skills).</li>
+<li>Chọn tạo kỹ năng mới bằng cách <strong>Tải lên</strong> (Upload) → chọn tệp <strong>tro-ly-hv2.zip</strong> → kiểm tra → <strong>Lưu</strong> và <strong>bật</strong> kỹ năng.</li>
+<li>Xong. Từ nay trợ lý có trong tài khoản, dùng được cả trên máy tính lẫn ứng dụng Gemini trên điện thoại.</li>
+    </ol>
+    <div class="ghi">Nếu báo lỗi tệp: giải nén <strong>tro-ly-hv2.zip</strong>, rồi ở bước 4 chọn cả thư mục <strong>tro-ly-hv2</strong>.
+      Theo Quy tắc của trường (Gemini thuộc Nhóm 2 – dùng có điều kiện): vào <strong>Cài đặt → Hoạt động</strong>, tắt
+      <strong>Giữ lại hoạt động</strong> để hội thoại không bị dùng huấn luyện AI; soạn xong nhớ xuất ra Tài liệu.</div>
+  </section>
+
+  <section aria-labelledby="dung">
+    <h2 id="dung">Dùng hằng ngày</h2>
+    <p>Mở cuộc trò chuyện mới, gõ <strong>/tro-ly-hv2</strong> rồi viết yêu cầu. Bấm <strong>Chép</strong> để lấy câu mẫu.</p>
+    <h3>Soạn bài <small>(gửi kèm ảnh chụp trang sách giáo khoa để trợ lý bám đúng sách)</small></h3>
+    <ul class="lenh">
+<li><code>Soạn kế hoạch bài dạy môn Toán lớp 6, bài “…”, sách Kết nối tri thức với cuộc sống, 2 tiết.</code><button class="chep" type="button" data-chep="Soạn kế hoạch bài dạy môn Toán lớp 6, bài “…”, sách Kết nối tri thức với cuộc sống, 2 tiết." aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Từ kế hoạch bài dạy trên, soạn dàn ý slide cho tiết 1, kèm lời giảng.</code><button class="chep" type="button" data-chep="Từ kế hoạch bài dạy trên, soạn dàn ý slide cho tiết 1, kèm lời giảng." aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Soạn 1 phiếu học tập cho hoạt động nhóm và 8 câu trắc nghiệm luyện tập (4 Biết, 3 Hiểu, 1 Vận dụng) có đáp án.</code><button class="chep" type="button" data-chep="Soạn 1 phiếu học tập cho hoạt động nhóm và 8 câu trắc nghiệm luyện tập (4 Biết, 3 Hiểu, 1 Vận dụng) có đáp án." aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Gợi ý lồng ghép củng cố Giáo dục AI vào bài “…” môn Ngữ văn lớp 7, dạy vào tuần đầu tháng 2.</code><button class="chep" type="button" data-chep="Gợi ý lồng ghép củng cố Giáo dục AI vào bài “…” môn Ngữ văn lớp 7, dạy vào tuần đầu tháng 2." aria-label="Chép câu lệnh">Chép</button></li>
+    </ul>
+    <h3>Hỏi đáp văn bản</h3>
+    <ul class="lenh">
+<li><code>Chuyên đề Giáo dục AI có chấm điểm, xếp loại học sinh không?</code><button class="chep" type="button" data-chep="Chuyên đề Giáo dục AI có chấm điểm, xếp loại học sinh không?" aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Lồng ghép Giáo dục AI vào môn Toán lớp 7 cần lưu ý những gì?</code><button class="chep" type="button" data-chep="Lồng ghép Giáo dục AI vào môn Toán lớp 7 cần lưu ý những gì?" aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Trường mình được dùng công cụ AI nào với học sinh lớp 6?</code><button class="chep" type="button" data-chep="Trường mình được dùng công cụ AI nào với học sinh lớp 6?" aria-label="Chép câu lệnh">Chép</button></li>
+<li><code>Khung năng lực số của học sinh THCS gồm những miền nào?</code><button class="chep" type="button" data-chep="Khung năng lực số của học sinh THCS gồm những miền nào?" aria-label="Chép câu lệnh">Chép</button></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="nho">
+    <h2 id="nho">Ba điều nhớ trước khi bấm “Gửi”</h2>
+    <div class="ba">
+      <div><h3>Xoá tên</h3><p>Không gửi họ tên, ảnh, điểm, hoàn cảnh của học sinh; cần ví dụ thì dùng HS01, HS02…</p></div>
+      <div><h3>Kiểm tra</h3><p>Đối chiếu kiến thức, đáp án với sách giáo khoa; sửa chỗ sai. Thầy cô chịu trách nhiệm về nội dung.</p></div>
+      <div><h3>Ghi rõ</h3><p>Ghi rõ tài liệu có dùng AI hỗ trợ – trợ lý đã viết sẵn câu ghi ở cuối mỗi sản phẩm.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="vb">
+    <h2 id="vb">8 văn bản đi kèm để tra cứu</h2>
+    <ul class="vb">
+<li><strong>QĐ 1528/QĐ-TTg</strong> (11/8/2026) – Phê duyệt Chương trình quốc gia phát triển nhân lực trí tuệ nhân tạo đến năm 2030, định hướng đến năm 2035</li>
+<li><strong>QĐ 2422/QĐ-BGDĐT</strong> (18/8/2026) – Khung nội dung giáo dục trí tuệ nhân tạo cho học sinh phổ thông</li>
+<li><strong>CV 5588/BGDĐT-GDPT</strong> (19/8/2026) – Hướng dẫn triển khai thực hiện nội dung giáo dục trí tuệ nhân tạo cho học sinh phổ thông từ năm học 2026–2027</li>
+<li><strong>KH 4758/KH-SGDĐT</strong> (08/9/2026) – Kế hoạch triển khai thực hiện nội dung giáo dục trí tuệ nhân tạo cho học sinh phổ thông và học viên giáo dục thường xuyên trên địa bàn thành phố Hà Nội</li>
+<li><strong>CV 6206/BGDĐT-GDPT</strong> (14/9/2026) – Hướng dẫn triển khai thực hiện giáo dục an toàn mạng toàn diện trong các cơ sở giáo dục phổ thông năm học 2026–2027</li>
+<li><strong>KH 1975/KH-BGDĐT</strong> (22/9/2026) – Biên soạn nội dung và hướng dẫn thực hiện nội dung giáo dục trí tuệ nhân tạo (nội dung cốt lõi) cho học sinh phổ thông</li>
+<li><strong>Thông tư 85/2026/TT-BGDĐT</strong> (30/9/2026) – Quy định về tổ chức hoạt động giáo dục tăng cường và hoạt động giáo dục theo nhu cầu người học tại các cơ sở giáo dục phổ thông</li>
+<li><strong>CV 3456/BGDĐT-GDPT</strong> (27/6/2025) – Hướng dẫn triển khai thực hiện khung năng lực số cho học sinh phổ thông và học viên giáo dục thường xuyên</li>
+    </ul>
+    <p class="ghi">Cập nhật đến 17/12/2026. Câu nào văn bản đi kèm chưa có, trợ lý tìm thêm trên trang chính thức
+      (Chính phủ, Bộ, Sở) và ghi rõ là thông tin cần kiểm chứng.</p>
+  </section>
+
+  <p style="text-align:center"><a class="nut nut-do" href="tai-ve/tro-ly-hv2.zip" download>🎁 Tải trợ lý tro-ly-hv2.zip</a></p>
+</main>
+
+<footer>
+  Đỗ Nam – THCS Hồng Vân 2 · Giáng sinh 2026<br>
+  Ảnh minh hoạ tạo bằng Nano Banana, nhạc nền không lời tạo bằng ElevenLabs.
+</footer>
+
+<button id="nhac" type="button" aria-pressed="false"><img src="assets/img/chuong.png" alt="">
+  <span>Bật nhạc</span></button>
+<audio id="am" src="assets/audio/chuong-giang-sinh.mp3" loop preload="none"></audio>
+
+<script>
+(() => {
+  // Nhạc nền: trình duyệt chặn tự phát → phát ở lần chạm/bấm đầu tiên, trừ khi thầy cô đã tắt (ghi nhớ).
+  const am = document.getElementById('am'), nut = document.getElementById('nhac'), nhan = nut.querySelector('span');
+  am.volume = 0.35;
+  const ve = on => { nut.classList.toggle('dang', on); nut.setAttribute('aria-pressed', on); nhan.textContent = on ? 'Tắt nhạc' : 'Bật nhạc'; };
+  const phat = () => am.play().then(() => ve(true)).catch(() => ve(false));
+  nut.addEventListener('click', e => {
+    e.stopPropagation();
+    if (am.paused) { localStorage.removeItem('tat-nhac'); phat(); } else { am.pause(); ve(false); localStorage.setItem('tat-nhac', '1'); }
+  });
+  const lanDau = () => { if (!localStorage.getItem('tat-nhac') && am.paused) phat(); };
+  ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, lanDau, { once: true }));
+
+  // Nút chép câu lệnh
+  document.querySelectorAll('.chep').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.chep); } catch {
+      const t = document.createElement('textarea'); t.value = b.dataset.chep; document.body.append(t); t.select();
+      document.execCommand('copy'); t.remove();
+    }
+    b.textContent = 'Đã chép'; b.classList.add('da');
+    setTimeout(() => { b.textContent = 'Chép'; b.classList.remove('da'); }, 1600);
+  }));
+
+  // Tuyết rơi nhẹ
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.getElementById('tuyet'), x = c.getContext('2d');
+  let w, hh, bong = [];
+  const co = () => { w = c.width = innerWidth; hh = c.height = innerHeight;
+    bong = Array.from({ length: Math.round(Math.min(70, w / 16)) }, () => ({ x: Math.random() * w, y: Math.random() * hh,
+      r: 1 + Math.random() * 2.6, v: .3 + Math.random() * .8, g: Math.random() * 6.28 })); };
+  co(); addEventListener('resize', co);
+  (function ve() {
+    x.clearRect(0, 0, w, hh); x.fillStyle = 'rgba(255,255,255,.85)';
+    for (const b of bong) {
+      b.y += b.v; b.g += .01; b.x += Math.sin(b.g) * .4;
+      if (b.y > hh) { b.y = -5; b.x = Math.random() * w; }
+      x.beginPath(); x.arc(b.x, b.y, b.r, 0, 6.28); x.fill();
+    }
+    requestAnimationFrame(ve);
+  })();
+})();
+</script>
+</body>
+</html>
