@@ -69,6 +69,9 @@ ol.buoc li::before{content:counter(b);position:absolute;left:14px;top:12px;width
 .anh-buoc{display:block;width:100%;max-width:640px;height:auto;margin:10px 0 2px;border:1px solid var(--vien);
   border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
 .ghi{background:#fff4d6;border-left:5px solid var(--vang);border-radius:10px;padding:12px 16px;margin-top:14px}
+.ghi ul{margin:0;padding-left:20px}
+.ghi li+li{margin-top:6px}
+ol.buoc.dt li::before{content:counter(b,lower-alpha);background:var(--thong)}
 ul.lenh{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
 ul.lenh li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--vien);border-radius:14px;
   padding:12px 14px}
@@ -168,7 +171,7 @@ footer{text-align:center;color:var(--mo);padding:24px 20px 90px;border-top:1px s
 <li>Bấm <strong>Create</strong> → chọn <strong>Upload</strong>.<a href="assets/img/huong-dan/b3-upload.jpg" target="_blank" rel="noopener" title="Bấm để xem ảnh to"><img class="anh-buoc" src="assets/img/huong-dan/b3-upload.jpg" alt="Ảnh minh hoạ bước này" loading="lazy"></a></li>
 <li>Bấm chữ <strong>files</strong> (hoặc kéo thả tệp vào khung) → chọn tệp <strong>tro-ly-hv2.zip</strong>.<a href="assets/img/huong-dan/b4-chon-tep.jpg" target="_blank" rel="noopener" title="Bấm để xem ảnh to"><img class="anh-buoc" src="assets/img/huong-dan/b4-chon-tep.jpg" alt="Ảnh minh hoạ bước này" loading="lazy"></a></li>
 <li>Gemini tự điền tên, mô tả, hướng dẫn và 13 tệp đi kèm – không phải gõ gì. Bấm <strong>Create</strong> ở góc trên bên phải.<a href="assets/img/huong-dan/b5-create.jpg" target="_blank" rel="noopener" title="Bấm để xem ảnh to"><img class="anh-buoc" src="assets/img/huong-dan/b5-create.jpg" alt="Ảnh minh hoạ bước này" loading="lazy"></a></li>
-<li>Hiện <strong>Skill created</strong> và <strong>tro-ly-hv2</strong> nằm ở mục <strong>Installed</strong> là xong. Trợ lý dùng được cả trên máy tính lẫn ứng dụng Gemini trên điện thoại.<a href="assets/img/huong-dan/b6-da-cai.jpg" target="_blank" rel="noopener" title="Bấm để xem ảnh to"><img class="anh-buoc" src="assets/img/huong-dan/b6-da-cai.jpg" alt="Ảnh minh hoạ bước này" loading="lazy"></a></li>
+<li>Hiện <strong>Skill created</strong> và <strong>tro-ly-hv2</strong> nằm ở mục <strong>Installed</strong> là xong. Trợ lý dùng được cả trên máy tính lẫn <a href="#dien-thoai">ứng dụng Gemini trên điện thoại</a>.<a href="assets/img/huong-dan/b6-da-cai.jpg" target="_blank" rel="noopener" title="Bấm để xem ảnh to"><img class="anh-buoc" src="assets/img/huong-dan/b6-da-cai.jpg" alt="Ảnh minh hoạ bước này" loading="lazy"></a></li>
     </ol>
     <div class="ghi">Ảnh theo giao diện <strong>tiếng Anh</strong> của Gemini. Nếu báo lỗi tệp: giải nén <strong>tro-ly-hv2.zip</strong>,
       rồi ở bước 5 bấm chữ <strong>folder</strong> và chọn cả thư mục <strong>tro-ly-hv2</strong>. Cách vào khác: bánh răng <strong>Settings</strong> (góc dưới bên trái) → <strong>Gems</strong> → <strong>View skills</strong> → <strong>Create</strong> → <strong>Upload</strong>. Ở tài khoản chưa có kỹ năng nào, nút đó ghi <strong>Create skills</strong> và mở ra mẫu tự gõ – khi đó bấm mũi tên quay lại để về danh sách Skills.<br>
@@ -200,6 +203,22 @@ footer{text-align:center;color:var(--mo);padding:24px 20px 90px;border-top:1px s
 <li><code>Trường mình được dùng công cụ AI nào với học sinh lớp 6?</code><button class="chep" type="button" data-chep="Trường mình được dùng công cụ AI nào với học sinh lớp 6?" aria-label="Chép câu lệnh">Chép</button></li>
 <li><code>Khung năng lực số của học sinh THCS gồm những miền nào?</code><button class="chep" type="button" data-chep="Khung năng lực số của học sinh THCS gồm những miền nào?" aria-label="Chép câu lệnh">Chép</button></li>
     </ul>
+  </section>
+
+  <section aria-labelledby="dien-thoai">
+    <h2 id="dien-thoai">📱 Dùng trên điện thoại</h2>
+    <p>Trợ lý đi theo <strong>tài khoản</strong>, không theo máy: cài một lần trên máy tính là điện thoại đăng nhập cùng tài khoản dùng được ngay.</p>
+    <ol class="buoc dt">
+<li>Cài ứng dụng <strong>Gemini</strong> (Android: <strong>CH Play</strong>, iPhone: <strong>App Store</strong>); đã có thì cập nhật lên bản mới nhất.</li>
+<li>Mở ứng dụng, bấm <strong>ảnh đại diện</strong> ở góc trên bên phải, chọn <strong>đúng tài khoản đã cài trợ lý</strong> (tài khoản trường hoặc Gmail).</li>
+<li>Mở cuộc trò chuyện mới, gõ <strong>@</strong> rồi chọn <strong>tro-ly-hv2</strong> (ứng dụng chưa cập nhật thì gõ <strong>/</strong>). Viết yêu cầu rồi gửi như trên máy tính.</li>
+<li>Bấm dấu <strong>+</strong> cạnh ô nhập để <strong>chụp trang sách</strong> bằng camera hoặc chọn ảnh có sẵn – tiện hơn trên máy tính.</li>
+    </ol>
+    <div class="ghi"><ul>
+<li>Ứng dụng trên điện thoại <strong>chưa tải được tệp .zip</strong> – bước cài phải làm trên máy tính. Mượn máy tính cũng được: đăng nhập tài khoản của mình, cài xong nhớ <strong>đăng xuất</strong>.</li>
+<li>Gõ @ mà không thấy trợ lý: xem lại tài khoản đang đăng nhập và cập nhật ứng dụng. Vẫn không thấy thì mở <strong>Chrome</strong> (hoặc Safari) trên điện thoại, vào <strong>gemini.google.com</strong> và dùng như trên máy tính.</li>
+<li>Xem hoặc xoá trợ lý trong ứng dụng: menu <strong>☰</strong> → <strong>Customize</strong> → <strong>Skills</strong>.</li>
+    </ul></div>
   </section>
 
   <section aria-labelledby="nho">
